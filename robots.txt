@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pardedeyeremia-sketch.github.io/yp-financial-guide/sitemap.xml

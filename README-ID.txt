@@ -35,3 +35,37 @@ PEMBARUAN TAUTAN PARTNER
 - Tautan ini dipasang pada tombol "Kunjungi situs Exness".
 - Tautan mobile khusus tidak dipasang karena tombol website menggunakan tautan web utama.
 - Sebelum dipublikasikan, pastikan materi, penempatan tautan, dan kanal promosi sesuai ketentuan partner Exness yang berlaku.
+
+
+PEMBARUAN SEO DAN KONTEN
+File tambahan:
+- artikel/ : enam artikel edukasi orisinal berbahasa Indonesia.
+- sitemap.xml : daftar URL untuk mesin pencari.
+- robots.txt : aturan crawling publik dan lokasi sitemap.
+- kalender-konten-30-hari.csv : 30 ide/caption edukasi untuk dijadwalkan.
+
+CARA UPDATE DI GITHUB
+1. Ekstrak ZIP versi terbaru.
+2. Buka repository dan pilih Add file > Upload files.
+3. Unggah seluruh isi folder yp-financial-guide ke root repository, termasuk folder artikel.
+4. Pilih Commit changes ke branch main.
+5. GitHub Actions akan menjalankan deployment otomatis setelah commit.
+6. Setelah workflow hijau, cek homepage dan keenam artikel.
+
+SEO DASAR
+1. Buka Google Search Console: https://search.google.com/search-console
+2. Tambahkan properti URL prefix:
+   https://pardedeyeremia-sketch.github.io/yp-financial-guide/
+3. Verifikasi kepemilikan dengan metode yang disediakan Google.
+4. Kirim sitemap:
+   https://pardedeyeremia-sketch.github.io/yp-financial-guide/sitemap.xml
+5. Pengindeksan tidak instan dan tidak dijamin.
+
+PENJADWALAN KONTEN
+- Gunakan kalender-konten-30-hari.csv sebagai bank konten.
+- Mulai 3–4 posting per minggu agar konsisten tanpa spam.
+- Gunakan Meta Business Suite untuk Facebook/Instagram dan TikTok Studio untuk video jika fitur tersedia.
+- Periksa aturan promosi partner Exness terbaru sebelum menyertakan nama, logo, tautan, atau ajakan pendaftaran.
+- Jangan menjanjikan hasil, memberi sinyal transaksi, mendorong deposit, atau menargetkan orang rentan.
+- Beri label hubungan afiliasi dengan jelas pada materi yang memuat tautan partner.
+- Jangan gunakan iklan berbayar atau materi berlogo/bermerek Exness kecuali secara eksplisit diizinkan oleh kebijakan tertulis yang berlaku.
